@@ -4,11 +4,18 @@ Offizielles Repository für Windows-Veröffentlichungen und Updateinformationen.
 
 ## Veröffentlichungen
 
-Installations- und Downloadpakete werden hier unter [Releases](https://github.com/DieListe01/ON_AIR-Releases/releases) bereitgestellt, sobald das Paket für die Veröffentlichung erstellt und geprüft wurde. Dieses Repository enthält derzeit noch keinen veröffentlichten Installer oder Spieldownload.
+**[Aktuelle Windows-Version herunterladen](https://github.com/DieListe01/ON_AIR-Releases/releases/latest)**
+
+1. Unter **Assets** den Windows-Installer auswählen (`ON_AIR_Setup_<Version>_x64.exe`).
+2. Die heruntergeladene EXE starten und den Installationsanweisungen folgen.
+
+Das Update-ZIP und die automatisch erzeugten „Source code“-Archive sind nicht für die Erstinstallation vorgesehen. Frühere Versionen und ihre Release-Hinweise findest du unter [Releases](https://github.com/DieListe01/ON_AIR-Releases/releases).
 
 ## Aktualisierungen
 
-Die automatische Updateprüfung und Installation im Spiel sind im aktuell geprüften Windows-Build noch nicht enthalten. Bis dahin müssen neue Versionen manuell über die Releases geladen werden.
+Laut den Release-Hinweisen unterstützt die Windows-Version ab 0.1.3 eine automatische Prüfung auf neue Versionen beim Spielstart. Ist eine neue Version verfügbar, wird sie im Spielmenü angezeigt. Das Updatepaket wird vor der Installation auf Signatur und Prüfsumme geprüft.
+
+Falls im Spiel kein Update angeboten wird, kannst du den aktuellen Windows-Installer auch über den Downloadlink oben beziehen. Spielstände und Einstellungen werden laut Release-Hinweisen im persönlichen Benutzerdatenordner gespeichert.
 
 ## Anzeigeeinstellungen
 
